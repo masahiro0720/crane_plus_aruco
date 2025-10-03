@@ -1,0 +1,22 @@
+<!-- 既存の group_state の間でも構わない -->
+<group_state name="home" group="arm">
+  <joint name="crane_plus_joint1" value="0"/>
+  <joint name="crane_plus_joint2" value="0"/>
+  <joint name="crane_plus_joint3" value="0"/>
+  <joint name="crane_plus_joint4" value="0"/>
+</group_state>
+
+<group_state name="pick" group="arm">
+  <joint name="crane_plus_joint1" value="0.1"/>
+  <joint name="crane_plus_joint2" value="-0.5"/>
+  <joint name="crane_plus_joint3" value="0.3"/>
+  <joint name="crane_plus_joint4" value="0"/>
+</group_state>
+
+<group_state name="place" group="arm">
+  <joint name="crane_plus_joint1" value="-0.2"/>
+  <joint name="crane_plus_joint2" value="0.4"/>
+  <joint name="crane_plus_joint3" value="-0.3"/>
+  <joint name="crane_plus_joint4" value="0"/>
+</group_state>
+

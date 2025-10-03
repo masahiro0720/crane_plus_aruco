@@ -1,0 +1,34 @@
+home:
+  crane_plus_joint1: 0.0
+  crane_plus_joint2: -1.16937
+  crane_plus_joint3: -2.00713
+  crane_plus_joint4: -0.73304
+  crane_plus_joint_hand: 0.0
+
+left:
+  crane_plus_joint1: 1.5708    # 90° → ラジアン
+  crane_plus_joint2: -1.16937 # -67° → ラジアン
+  crane_plus_joint3: -2.00713 # -115° → ラジアン
+  crane_plus_joint4: -0.73304 # -42° → ラジアン
+  crane_plus_joint_hand: 0.0
+
+right:
+  crane_plus_joint1: -1.5708  # -90° → ラジアン
+  crane_plus_joint2: -1.16937 # -67° → ラジアン
+  crane_plus_joint3: -2.00713 # -115° → ラジアン
+  crane_plus_joint4: -0.73304 # -42° → ラジアン
+  crane_plus_joint_hand: 0.0
+
+pick: # 4を押したときの姿勢
+  crane_plus_joint1: 0.0
+  crane_plus_joint2: 0.17453  # 10° → ラジアン
+  crane_plus_joint3: -1.46608 # -84° → ラジアン
+  crane_plus_joint4: -1.51844 # -87° → ラジアン
+  crane_plus_joint_hand: 0.0
+
+place: # 5を押したときの姿勢
+  crane_plus_joint1: 0.0
+  crane_plus_joint2: 0.13963  # 8° → ラジアン
+  crane_plus_joint3: -0.66322 # -38° → ラジアン
+  crane_plus_joint4: -0.83776 # -48° → ラジアン
+  crane_plus_joint_hand: 0.0
